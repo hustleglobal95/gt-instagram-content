@@ -2,6 +2,85 @@
   "about": "Deep research knowledge base. Newest run first.",
   "runs": [
     {
+      "at": "2026-12-01T05:04:07.385Z",
+      "provider": "openai",
+      "articles": [
+        {
+          "title": "The Best Damn Fashion Gift Guide 2026",
+          "url": "https://sparktoro.com/blog/the-best-damn-fashion-gift-guide-2026/"
+        },
+        {
+          "title": "NEW Feature: Share of Influence Lets You Calculate which Channels Contribute to any Buyer Journey",
+          "url": "https://sparktoro.com/blog/new-feature-share-of-influence-lets-you-calculate-which-channels-contribute-to-any-buyer-journey/"
+        },
+        {
+          "title": "A transparent pricing model for AI",
+          "url": "https://www.growthunhinged.com/p/pass-through-pricing-for-ai"
+        },
+        {
+          "title": "The B2B buyer journey with AI",
+          "url": "https://www.growthunhinged.com/p/the-b2b-buyer-journey-with-ai"
+        },
+        {
+          "title": "5 GTM plays working right now",
+          "url": "https://www.growthunhinged.com/p/5-gtm-plays-working-right-now"
+        },
+        {
+          "title": "Inside Clay’s GTM machine",
+          "url": "https://www.growthunhinged.com/p/inside-clay-s-gtm-machine"
+        }
+      ],
+      "findings": [
+        {
+          "id": "dr_20261201_1",
+          "name": "fashion gift recommendations",
+          "device": "list includes at least 5 unique product recommendations with specific brands",
+          "evidence": "Rand Fishkin mentions, 'If you want to get the guy in your life the classiest outfit elevation device in menswear world, Drake’s is the pick.'",
+          "angle": "Create an ad featuring a curated list of top fashion gifts from expert influencers.",
+          "url": "https://sparktoro.com/blog/the-best-damn-fashion-gift-guide-2026/"
+        },
+        {
+          "id": "dr_20261201_2",
+          "name": "Channel Influence Insight",
+          "device": "headline specifies the feature's benefit in under 10 words",
+          "evidence": "For wine fridge buyers, the journey involves 4-7 touchpoints, while enterprise B2B software solutions require 15-20 touchpoints.",
+          "angle": "Create an ad showcasing how SparkToro identifies key channels for specific buyer journeys.",
+          "url": "https://sparktoro.com/blog/new-feature-share-of-influence-lets-you-calculate-which-channels-contribute-to-any-buyer-journey/"
+        },
+        {
+          "id": "dr_20261201_3",
+          "name": "transparent pricing model",
+          "device": "pricing model clearly breaks down costs for customers",
+          "evidence": "Gumloop’s price per credit dropped 70% in the new model, and every chat includes an exact cost breakdown: how many credits were spent on infrastructure, inference, and so on.",
+          "angle": "Create an ad showcasing a transparent pricing breakdown for AI services, highlighting cost savings and clarity.",
+          "url": "https://www.growthunhinged.com/p/pass-through-pricing-for-ai"
+        },
+        {
+          "id": "dr_20261201_4",
+          "name": "orchestration fee strategy",
+          "device": "fee structure is justified and competitive compared to similar services",
+          "evidence": "Gumloop ultimately settled on 8% as a balance between making AI usage affordable and capturing the value of its orchestration platform, matching OpenRouter’s Business tier fee.",
+          "angle": "Design an ad that emphasizes the competitive orchestration fee of 8% for AI services, comparing it to other platforms.",
+          "url": "https://www.growthunhinged.com/p/pass-through-pricing-for-ai"
+        }
+      ],
+      "log": [
+        "DEEP RESEARCH RUN 2026-12-01T05:04:07.385Z",
+        "feed ok: https://copyhackers.com/feed/ (14 items)",
+        "feed ok: https://adespresso.com/feed/ (10 items)",
+        "  junk title skipped: 15 Fresh Facebook Ad Examples to Inspire Your Next Campaign ",
+        "feed ok: https://sparktoro.com/blog/feed/ (10 items)",
+        "feed FAILED: https://www.marketingweek.com/feed/ (HTTP 403)",
+        "feed ok: https://www.growthunhinged.com/feed (20 items)",
+        "6 fresh articles collected",
+        "distilling with openai",
+        "  STRONG finding: fashion gift recommendations",
+        "  STRONG finding: Channel Influence Insight",
+        "  STRONG finding: transparent pricing model",
+        "  STRONG finding: orchestration fee strategy"
+      ]
+    },
+    {
       "at": "2026-11-24T01:53:31.690Z",
       "provider": "openai",
       "articles": [

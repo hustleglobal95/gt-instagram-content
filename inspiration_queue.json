@@ -2802,5 +2802,267 @@
     "whyItWorks": "It quantifies the frequency of brand mentions in responses, providing marketers with actionable insights into consumer behavior regarding brand interactions with AI tools. Evidence: 12.1% of responses containing one or more brands/products/companies is nothing to shake a stick at",
     "gtAngle": "Create an infographic showing the percentage of brand mentions in AI responses to attract marketers",
     "url": "https://sparktoro.com/blog/we-analyzed-11800-chatgpt-prompts-from-12000-users-to-answer-how-do-americans-use-ai-tools-in-2026/"
+  },
+  {
+    "id": "rs_1g583ao",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/news/why-chime-took-its-marketing-in-house-and-what-it-has-learned-so-far/874935/",
+    "capturedAt": "2026-12-01T05:04:07.152Z",
+    "structure": {
+      "wordCount": 14,
+      "lineCount": 1,
+      "avgWordsPerLine": 14,
+      "hookLength": 14,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "rs_1v1orht",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/news/kfc-sends-the-colonel-to-arrakis-with-multichannel-dune-collaboration/875822/",
+    "capturedAt": "2026-12-01T05:04:07.152Z",
+    "structure": {
+      "wordCount": 10,
+      "lineCount": 1,
+      "avgWordsPerLine": 10,
+      "hookLength": 10,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "rs_1htilpp",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/news/how-danones-new-cmo-will-integrate-media-with-recommendation-led-model/875618/",
+    "capturedAt": "2026-12-01T05:04:07.152Z",
+    "structure": {
+      "wordCount": 10,
+      "lineCount": 1,
+      "avgWordsPerLine": 10,
+      "hookLength": 10,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "rs_u6v1n",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
+    "capturedAt": "2026-12-01T05:04:07.152Z",
+    "structure": {
+      "wordCount": 11,
+      "lineCount": 1,
+      "avgWordsPerLine": 11,
+      "hookLength": 11,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "rs_5ejx1y",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/news/winners-and-losers-black-friday-2026/875836/",
+    "capturedAt": "2026-12-01T05:04:07.152Z",
+    "structure": {
+      "wordCount": 7,
+      "lineCount": 1,
+      "avgWordsPerLine": 7,
+      "hookLength": 7,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "rs_156ykii",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/spons/how-brands-can-turn-consumer-moments-into-stories-that-resonate/875579/",
+    "capturedAt": "2026-12-01T05:04:07.152Z",
+    "structure": {
+      "wordCount": 10,
+      "lineCount": 1,
+      "avgWordsPerLine": 10,
+      "hookLength": 10,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "rs_1son3sq",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/spons/marketers-dont-need-more-ai-tools-they-need-ai-that-actually-helps/875005/",
+    "capturedAt": "2026-12-01T05:04:07.152Z",
+    "structure": {
+      "wordCount": 12,
+      "lineCount": 1,
+      "avgWordsPerLine": 12,
+      "hookLength": 12,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "rs_g532s3",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/news/geico-unites-brand-icons-in-holiday-ad-mixing-human-craft-nostalgia/875728/",
+    "capturedAt": "2026-12-01T05:04:07.152Z",
+    "structure": {
+      "wordCount": 11,
+      "lineCount": 1,
+      "avgWordsPerLine": 11,
+      "hookLength": 11,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "rs_7erl31",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/news/brands-turn-to-handmade-craft-handfuls-of-creators-for-holiday-season/875335/",
+    "capturedAt": "2026-12-01T05:04:07.152Z",
+    "structure": {
+      "wordCount": 11,
+      "lineCount": 1,
+      "avgWordsPerLine": 11,
+      "hookLength": 11,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "rs_8td4h0",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/news/how-hershey-strategized-its-brand-film-to-be-more-than-a-90-minute-ad/875365/",
+    "capturedAt": "2026-12-01T05:04:07.152Z",
+    "structure": {
+      "wordCount": 13,
+      "lineCount": 1,
+      "avgWordsPerLine": 13,
+      "hookLength": 13,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "dr_20261201_1",
+    "source": "deep_research",
+    "name": "fashion gift recommendations",
+    "status": "new",
+    "addedAt": "2026-12-01T05:04:07.385Z",
+    "structure": {
+      "anatomy": "list includes at least 5 unique product recommendations with specific brands"
+    },
+    "whyItWorks": "The article showcases a variety of fashion items recommended by knowledgeable individuals, creating trust and authority in the suggestions. Evidence: Rand Fishkin mentions, 'If you want to get the guy in your life the classiest outfit elevation device in menswear world, Drake’s is the pick.'",
+    "gtAngle": "Create an ad featuring a curated list of top fashion gifts from expert influencers.",
+    "url": "https://sparktoro.com/blog/the-best-damn-fashion-gift-guide-2026/"
+  },
+  {
+    "id": "dr_20261201_2",
+    "source": "deep_research",
+    "name": "Channel Influence Insight",
+    "status": "new",
+    "addedAt": "2026-12-01T05:04:07.385Z",
+    "structure": {
+      "anatomy": "headline specifies the feature's benefit in under 10 words"
+    },
+    "whyItWorks": "This feature provides a detailed breakdown of how different channels impact buyer journeys, allowing marketers to understand which sources are most effective at each stage of the process. Evidence: For wine fridge buyers, the journey involves 4-7 touchpoints, while enterprise B2B software solutions require 15-20 touchpoints.",
+    "gtAngle": "Create an ad showcasing how SparkToro identifies key channels for specific buyer journeys.",
+    "url": "https://sparktoro.com/blog/new-feature-share-of-influence-lets-you-calculate-which-channels-contribute-to-any-buyer-journey/"
+  },
+  {
+    "id": "dr_20261201_3",
+    "source": "deep_research",
+    "name": "transparent pricing model",
+    "status": "new",
+    "addedAt": "2026-12-01T05:04:07.385Z",
+    "structure": {
+      "anatomy": "pricing model clearly breaks down costs for customers"
+    },
+    "whyItWorks": "It creates trust through transparency, allowing customers to see exactly what they are paying for, which is crucial in a market where pricing can often feel opaque. Evidence: Gumloop’s price per credit dropped 70% in the new model, and every chat includes an exact cost breakdown: how many credits were spent on infrastructure, inference, and so on.",
+    "gtAngle": "Create an ad showcasing a transparent pricing breakdown for AI services, highlighting cost savings and clarity.",
+    "url": "https://www.growthunhinged.com/p/pass-through-pricing-for-ai"
+  },
+  {
+    "id": "dr_20261201_4",
+    "source": "deep_research",
+    "name": "orchestration fee strategy",
+    "status": "new",
+    "addedAt": "2026-12-01T05:04:07.385Z",
+    "structure": {
+      "anatomy": "fee structure is justified and competitive compared to similar services"
+    },
+    "whyItWorks": "The 8% orchestration fee balances affordability for customers while capturing the value of the platform, making it competitive against other models. Evidence: Gumloop ultimately settled on 8% as a balance between making AI usage affordable and capturing the value of its orchestration platform, matching OpenRouter’s Business tier fee.",
+    "gtAngle": "Design an ad that emphasizes the competitive orchestration fee of 8% for AI services, comparing it to other platforms.",
+    "url": "https://www.growthunhinged.com/p/pass-through-pricing-for-ai"
   }
 ]
