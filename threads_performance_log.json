@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:08:42.579Z",
+  "updated": "2026-12-08T18:14:09.680Z",
   "count": 0,
   "ranking_basis": "total",
   "min_views_for_rate": 25,
@@ -42,15 +42,15 @@
     "errors": [
       {
         "mediaId": "Markus account insights",
-        "message": "Error validating access token: Session has expired on Wednesday, 21-Oct-26 19:14:49 PDT. The current time is Monday, 07-Dec-26 11:08:42 PST."
+        "message": "Error validating access token: Session has expired on Wednesday, 21-Oct-26 19:14:49 PDT. The current time is Tuesday, 08-Dec-26 10:14:09 PST."
       },
       {
         "mediaId": "Markus threads",
-        "message": "Markus threads page 0: Error validating access token: Session has expired on Wednesday, 21-Oct-26 19:14:49 PDT. The current time is Monday, 07-Dec-26 11:08:42 PST."
+        "message": "Markus threads page 0: Error validating access token: Session has expired on Wednesday, 21-Oct-26 19:14:49 PDT. The current time is Tuesday, 08-Dec-26 10:14:09 PST."
       },
       {
         "mediaId": "Markus replies",
-        "message": "Markus replies page 0: Error validating access token: Session has expired on Wednesday, 21-Oct-26 19:14:49 PDT. The current time is Monday, 07-Dec-26 11:08:42 PST."
+        "message": "Markus replies page 0: Error validating access token: Session has expired on Wednesday, 21-Oct-26 19:14:49 PDT. The current time is Tuesday, 08-Dec-26 10:14:09 PST."
       }
     ]
   }
