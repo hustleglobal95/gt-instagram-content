@@ -2,6 +2,70 @@
   "about": "Deep research knowledge base. Newest run first.",
   "runs": [
     {
+      "at": "2026-12-08T03:47:39.919Z",
+      "provider": "openai",
+      "articles": [
+        {
+          "title": "Why B2B is betting on Meta",
+          "url": "https://www.growthunhinged.com/p/b2b-meta-ad-playbook"
+        },
+        {
+          "title": "The SaaSpocalypse, by the numbers",
+          "url": "https://www.growthunhinged.com/p/saas-growth-benchmarks-2026"
+        }
+      ],
+      "findings": [
+        {
+          "id": "dr_20261208_1",
+          "name": "Cost-Per-Lead Comparison",
+          "device": "include a direct cost comparison in the headline or subheadline",
+          "evidence": "Clay now sees a $10 cost per lead (CPL) on Meta compared to a $25 CPL on LinkedIn.",
+          "angle": "Create an ad that compares the cost-per-lead of Meta versus LinkedIn for B2B companies.",
+          "url": "https://www.growthunhinged.com/p/b2b-meta-ad-playbook"
+        },
+        {
+          "id": "dr_20261208_2",
+          "name": "Targeting Strategy",
+          "device": "state the percentage increase in match rates achieved through targeting in the ad copy",
+          "evidence": "She told me this can raise match rates from roughly 20% to 50-80% depending on the company.",
+          "angle": "Design an ad that showcases the improved targeting capabilities of Meta, emphasizing the increased match rates.",
+          "url": "https://www.growthunhinged.com/p/b2b-meta-ad-playbook"
+        },
+        {
+          "id": "dr_20261208_3",
+          "name": "Growth Rate Benchmarking",
+          "device": "Include specific growth rate percentages for different company stages in your marketing materials.",
+          "evidence": "Median ARR growth was 10-15% and top-quartile companies grew 40%+ over the past 12 months.",
+          "angle": "Create an infographic that visually represents SaaS growth rates by company stage and highlights top-quartile performance.",
+          "url": "https://www.growthunhinged.com/p/saas-growth-benchmarks-2026"
+        },
+        {
+          "id": "dr_20261208_4",
+          "name": "Customer Retention Insights",
+          "device": "Present customer retention rates as a key selling point in promotional content.",
+          "evidence": "Top quartile SaaS companies still see NRR in the mid- to high-90s, which allows them to stay afloat from existing customers alone.",
+          "angle": "Design a campaign that showcases high retention rates as a badge of reliability for your SaaS product.",
+          "url": "https://www.growthunhinged.com/p/saas-growth-benchmarks-2026"
+        }
+      ],
+      "log": [
+        "DEEP RESEARCH RUN 2026-12-08T03:47:39.919Z",
+        "feed ok: https://copyhackers.com/feed/ (14 items)",
+        "feed ok: https://adespresso.com/feed/ (10 items)",
+        "  junk title skipped: 15 Fresh Facebook Ad Examples to Inspire Your Next Campaign ",
+        "feed ok: https://sparktoro.com/blog/feed/ (10 items)",
+        "feed FAILED: https://www.marketingweek.com/feed/ (HTTP 403)",
+        "feed ok: https://www.growthunhinged.com/feed (20 items)",
+        "feed FAILED: https://ariyh.com/feed (HTTP 404)",
+        "2 fresh articles collected",
+        "distilling with openai",
+        "  STRONG finding: Cost-Per-Lead Comparison",
+        "  STRONG finding: Targeting Strategy",
+        "  STRONG finding: Growth Rate Benchmarking",
+        "  STRONG finding: Customer Retention Insights"
+      ]
+    },
+    {
       "at": "2026-12-01T05:04:07.385Z",
       "provider": "openai",
       "articles": [
