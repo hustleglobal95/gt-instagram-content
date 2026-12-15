@@ -2,6 +2,52 @@
   "about": "Deep research knowledge base. Newest run first.",
   "runs": [
     {
+      "at": "2026-12-15T11:40:52.222Z",
+      "provider": "openai",
+      "articles": [
+        {
+          "title": "Dark Traffic Study 2026: Google Analytics Missed the Source of 1 in 5 Visits",
+          "url": "https://sparktoro.com/blog/dark-traffic-study-2026-google-analytics-missed-the-source-of-1-in-5-visits/"
+        },
+        {
+          "title": "Inside Gamma&#39;s creator playbook",
+          "url": "https://www.growthunhinged.com/p/gamma-creator-playbook"
+        }
+      ],
+      "findings": [
+        {
+          "id": "dr_20261215_1",
+          "name": "dark traffic attribution",
+          "device": "state the percentage of missed traffic attribution in the headline",
+          "evidence": "Google Analytics 4 recorded 1,861 sessions and accurately credited the source for 1,465 (78.7%). The remaining 396 sessions (21.3%) showed up as direct or unknown.",
+          "angle": "Create an ad campaign that emphasizes the importance of tracking dark traffic with a clear statistic about missed sessions.",
+          "url": "https://sparktoro.com/blog/dark-traffic-study-2026-google-analytics-missed-the-source-of-1-in-5-visits/"
+        },
+        {
+          "id": "dr_20261215_2",
+          "name": "creator marketing effectiveness",
+          "device": "headline states a clear result of the strategy in under 10 words",
+          "evidence": "Creators drove 1-in-3 new signups as Gamma scaled $0 to $100M ARR.",
+          "angle": "Create an ad showcasing how creators can drive signups for your product.",
+          "url": "https://www.growthunhinged.com/p/gamma-creator-playbook"
+        }
+      ],
+      "log": [
+        "DEEP RESEARCH RUN 2026-12-15T11:40:52.222Z",
+        "feed ok: https://copyhackers.com/feed/ (14 items)",
+        "feed ok: https://adespresso.com/feed/ (10 items)",
+        "  junk title skipped: 15 Fresh Facebook Ad Examples to Inspire Your Next Campaign ",
+        "feed ok: https://sparktoro.com/blog/feed/ (10 items)",
+        "feed FAILED: https://www.marketingweek.com/feed/ (HTTP 403)",
+        "feed ok: https://www.growthunhinged.com/feed (20 items)",
+        "feed FAILED: https://ariyh.com/feed (HTTP 404)",
+        "2 fresh articles collected",
+        "distilling with openai",
+        "  STRONG finding: dark traffic attribution",
+        "  STRONG finding: creator marketing effectiveness"
+      ]
+    },
+    {
       "at": "2026-12-08T03:47:39.919Z",
       "provider": "openai",
       "articles": [
