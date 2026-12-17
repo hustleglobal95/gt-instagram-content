@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:16:17.979944Z",
+  "updated": "2026-12-17T11:53:44.112928Z",
   "count": 150,
   "posts": [
     {
@@ -64,14 +64,7 @@
         "comments_external": 0,
         "engagement": 12
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 12,
       "_ig_attempted": true
     },
@@ -104,14 +97,7 @@
         "comments_external": 4,
         "engagement": 4
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 4,
       "_ig_attempted": true
     },
@@ -144,14 +130,7 @@
         "comments_external": 1,
         "engagement": 4
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 4,
       "_ig_attempted": true
     },
@@ -184,135 +163,8 @@
         "comments_external": 2,
         "engagement": 3
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 3,
-      "_ig_attempted": true
-    },
-    {
-      "sig": "car:twelve",
-      "layout": "carousel:twelve",
-      "file": "creatives/gt_car_20260822153039_1.jpg",
-      "is_reel": false,
-      "at": "2026-08-22T15:30:46.493473Z",
-      "caption": "Growth gets stuck in twelve places. Only one of them is yours this quarter.\n\nDemand side: acquisition, traffic, conversi",
-      "permalink": "https://www.instagram.com/p/DcWPXeSDH0O/",
-      "campaign_key": null,
-      "archetype": null,
-      "service": null,
-      "buyer": null,
-      "hook": null,
-      "cta": null,
-      "conversion_goal": null,
-      "ig": {
-        "likes": 1,
-        "comments": 1,
-        "saved": 0,
-        "shares": 0,
-        "reach": 0,
-        "views": 0,
-        "permalink": "https://www.instagram.com/p/DcWPXeSDH0O/",
-        "insights_ok": false,
-        "insights_metrics": "",
-        "own_comments": 1,
-        "comments_external": 0,
-        "engagement": 1
-      },
-      "fb": {
-        "reactions": 1,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 1
-      },
-      "engagement": 2,
-      "_ig_attempted": true
-    },
-    {
-      "sig": "ba:$0>$24k",
-      "layout": "beforeafter",
-      "file": "creatives/gt_auto_20260822_210053.jpg",
-      "is_reel": false,
-      "at": "2026-08-22T21:00:59.552998Z",
-      "caption": "Every quarter the wrong fix runs, this gap holds.\n\nEffort is rarely the problem. Aim is. Growth Terminal ranks the twelv",
-      "permalink": "https://www.instagram.com/p/DcW1GYFG3MF/",
-      "campaign_key": null,
-      "archetype": null,
-      "service": null,
-      "buyer": null,
-      "hook": null,
-      "cta": null,
-      "conversion_goal": null,
-      "ig": {
-        "likes": 1,
-        "comments": 1,
-        "saved": 0,
-        "shares": 0,
-        "reach": 0,
-        "views": 0,
-        "permalink": "https://www.instagram.com/p/DcW1GYFG3MF/",
-        "insights_ok": false,
-        "insights_metrics": "",
-        "own_comments": 1,
-        "comments_external": 0,
-        "engagement": 1
-      },
-      "fb": {
-        "reactions": 1,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 1
-      },
-      "engagement": 2,
-      "_ig_attempted": true
-    },
-    {
-      "sig": "reelfeat:Stop guessing where your",
-      "layout": "reel:feature",
-      "file": "creatives/gt_reel_20260823_130059.jpg",
-      "is_reel": true,
-      "at": "2026-08-23T13:05:13.035587Z",
-      "caption": "We find the one constraint capping your revenue, price the fix, and grade every call against real revenue. Diagnosis, no",
-      "permalink": "https://www.instagram.com/reel/DcYjdALkb53/",
-      "campaign_key": null,
-      "archetype": null,
-      "service": null,
-      "buyer": null,
-      "hook": null,
-      "cta": null,
-      "conversion_goal": null,
-      "ig": {
-        "likes": 1,
-        "comments": 1,
-        "saved": 0,
-        "shares": 0,
-        "reach": 0,
-        "views": 0,
-        "permalink": "https://www.instagram.com/reel/DcYjdALkb53/",
-        "insights_ok": false,
-        "insights_metrics": "",
-        "own_comments": 1,
-        "comments_external": 0,
-        "engagement": 1
-      },
-      "fb": {
-        "reactions": 1,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 1
-      },
-      "engagement": 2,
       "_ig_attempted": true
     },
     {
@@ -344,14 +196,7 @@
         "comments_external": 1,
         "engagement": 2
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 2,
       "_ig_attempted": true
     },
@@ -384,14 +229,7 @@
         "comments_external": 0,
         "engagement": 2
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 2,
       "_ig_attempted": true
     },
@@ -424,14 +262,7 @@
         "comments_external": 0,
         "engagement": 2
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 2,
       "_ig_attempted": true
     },
@@ -464,14 +295,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -504,14 +328,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -544,54 +361,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
-      "engagement": 1,
-      "_ig_attempted": true
-    },
-    {
-      "sig": "reelfeat:Stop guessing where your",
-      "layout": "reel:feature",
-      "file": "creatives/gt_reel_20260820_130055.jpg",
-      "is_reel": true,
-      "at": "2026-08-20T13:02:28.660054Z",
-      "caption": "We find the one constraint capping your revenue, price the fix, and grade every call against real revenue. Diagnosis, no",
-      "permalink": "https://www.instagram.com/reel/DcQ0wHyEcMK/",
-      "campaign_key": null,
-      "archetype": null,
-      "service": null,
-      "buyer": null,
-      "hook": null,
-      "cta": null,
-      "conversion_goal": null,
-      "ig": {
-        "likes": 0,
-        "comments": 1,
-        "saved": 0,
-        "shares": 0,
-        "reach": 0,
-        "views": 0,
-        "permalink": "https://www.instagram.com/reel/DcQ0wHyEcMK/",
-        "insights_ok": false,
-        "insights_metrics": "",
-        "own_comments": 1,
-        "comments_external": 0,
-        "engagement": 0
-      },
-      "fb": {
-        "reactions": 1,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 1
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -624,14 +394,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -664,25 +427,18 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
     {
-      "sig": "dem:Stop guessing which fix matter",
-      "layout": "demoted",
-      "file": "creatives/gt_auto_20260822_170110.jpg",
+      "sig": "car:twelve",
+      "layout": "carousel:twelve",
+      "file": "creatives/gt_car_20260822153039_1.jpg",
       "is_reel": false,
-      "at": "2026-08-22T17:01:15.998246Z",
-      "caption": "Stop guessing which fix matters.\n\nEffort is rarely the problem. Aim is. Growth Terminal ranks the twelve places growth g",
-      "permalink": "https://www.instagram.com/p/DcWZqjmG7BC/",
+      "at": "2026-08-22T15:30:46.493473Z",
+      "caption": "Growth gets stuck in twelve places. Only one of them is yours this quarter.\n\nDemand side: acquisition, traffic, conversi",
+      "permalink": "https://www.instagram.com/p/DcWPXeSDH0O/",
       "campaign_key": null,
       "archetype": null,
       "service": null,
@@ -691,38 +447,64 @@
       "cta": null,
       "conversion_goal": null,
       "ig": {
-        "likes": 0,
+        "likes": 1,
         "comments": 1,
         "saved": 0,
         "shares": 0,
         "reach": 0,
         "views": 0,
-        "permalink": "https://www.instagram.com/p/DcWZqjmG7BC/",
+        "permalink": "https://www.instagram.com/p/DcWPXeSDH0O/",
         "insights_ok": false,
         "insights_metrics": "",
         "own_comments": 1,
         "comments_external": 0,
-        "engagement": 0
-      },
-      "fb": {
-        "reactions": 1,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
         "engagement": 1
       },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
     {
-      "sig": "reelfeat:Your growth has one real",
+      "sig": "ba:$0>$24k",
+      "layout": "beforeafter",
+      "file": "creatives/gt_auto_20260822_210053.jpg",
+      "is_reel": false,
+      "at": "2026-08-22T21:00:59.552998Z",
+      "caption": "Every quarter the wrong fix runs, this gap holds.\n\nEffort is rarely the problem. Aim is. Growth Terminal ranks the twelv",
+      "permalink": "https://www.instagram.com/p/DcW1GYFG3MF/",
+      "campaign_key": null,
+      "archetype": null,
+      "service": null,
+      "buyer": null,
+      "hook": null,
+      "cta": null,
+      "conversion_goal": null,
+      "ig": {
+        "likes": 1,
+        "comments": 1,
+        "saved": 0,
+        "shares": 0,
+        "reach": 0,
+        "views": 0,
+        "permalink": "https://www.instagram.com/p/DcW1GYFG3MF/",
+        "insights_ok": false,
+        "insights_metrics": "",
+        "own_comments": 1,
+        "comments_external": 0,
+        "engagement": 1
+      },
+      "fb": null,
+      "engagement": 1,
+      "_ig_attempted": true
+    },
+    {
+      "sig": "reelfeat:Stop guessing where your",
       "layout": "reel:feature",
-      "file": "creatives/gt_reel_20260825_010054.jpg",
+      "file": "creatives/gt_reel_20260823_130059.jpg",
       "is_reel": true,
-      "at": "2026-08-25T01:05:38.043479Z",
+      "at": "2026-08-23T13:05:13.035587Z",
       "caption": "We find the one constraint capping your revenue, price the fix, and grade every call against real revenue. Diagnosis, no",
-      "permalink": "https://www.instagram.com/reel/DccasTkjsUI/",
+      "permalink": "https://www.instagram.com/reel/DcYjdALkb53/",
       "campaign_key": null,
       "archetype": null,
       "service": null,
@@ -731,67 +513,20 @@
       "cta": null,
       "conversion_goal": null,
       "ig": {
-        "likes": 0,
+        "likes": 1,
         "comments": 1,
         "saved": 0,
         "shares": 0,
         "reach": 0,
         "views": 0,
-        "permalink": "https://www.instagram.com/reel/DccasTkjsUI/",
+        "permalink": "https://www.instagram.com/reel/DcYjdALkb53/",
         "insights_ok": false,
         "insights_metrics": "",
         "own_comments": 1,
         "comments_external": 0,
-        "engagement": 0
-      },
-      "fb": {
-        "reactions": 1,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
         "engagement": 1
       },
-      "engagement": 1,
-      "_ig_attempted": true
-    },
-    {
-      "sig": "feat:Stop guessing where your growth is stuck:gt_face_06.png",
-      "layout": "feature",
-      "file": "creatives/gt_auto_20260825_170221.jpg",
-      "is_reel": false,
-      "at": "2026-08-25T17:02:29.127735Z",
-      "caption": "Stop guessing where your growth is stuck.\n\nMost teams pour budget into the part of the funnel that already works. Growth",
-      "permalink": "https://www.instagram.com/p/DceIMJgkTux/",
-      "campaign_key": null,
-      "archetype": null,
-      "service": null,
-      "buyer": null,
-      "hook": null,
-      "cta": null,
-      "conversion_goal": null,
-      "ig": {
-        "likes": 0,
-        "comments": 1,
-        "saved": 0,
-        "shares": 0,
-        "reach": 0,
-        "views": 0,
-        "permalink": "https://www.instagram.com/p/DceIMJgkTux/",
-        "insights_ok": false,
-        "insights_metrics": "",
-        "own_comments": 1,
-        "comments_external": 0,
-        "engagement": 0
-      },
-      "fb": {
-        "reactions": 1,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 1
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -824,14 +559,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -864,54 +592,7 @@
         "comments_external": 1,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
-      "engagement": 1,
-      "_ig_attempted": true
-    },
-    {
-      "sig": "feat:Know what's capping revenue before you s:gt_face_01.png",
-      "layout": "feature",
-      "file": "creatives/gt_auto_20260826_210103.jpg",
-      "is_reel": false,
-      "at": "2026-08-26T21:01:12.022200Z",
-      "caption": "Know what is capping revenue before you scale it.\n\nGrowth Terminal diagnoses the constraint, forecasts the upside as a r",
-      "permalink": "https://www.instagram.com/p/DchITXmgSbX/",
-      "campaign_key": null,
-      "archetype": null,
-      "service": null,
-      "buyer": null,
-      "hook": null,
-      "cta": null,
-      "conversion_goal": null,
-      "ig": {
-        "likes": 0,
-        "comments": 1,
-        "saved": 0,
-        "shares": 0,
-        "reach": 0,
-        "views": 0,
-        "permalink": "https://www.instagram.com/p/DchITXmgSbX/",
-        "insights_ok": false,
-        "insights_metrics": "",
-        "own_comments": 1,
-        "comments_external": 0,
-        "engagement": 0
-      },
-      "fb": {
-        "reactions": 1,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 1
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -944,14 +625,7 @@
         "comments_external": 1,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -984,14 +658,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -1024,14 +691,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -1064,14 +724,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -1104,14 +757,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -1144,14 +790,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -1184,14 +823,7 @@
         "comments_external": 1,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -1224,14 +856,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -1264,14 +889,7 @@
         "comments_external": 0,
         "engagement": 1
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 1,
       "_ig_attempted": true
     },
@@ -1304,14 +922,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1344,14 +955,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1384,14 +988,40 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
+      "fb": null,
+      "engagement": 0,
+      "_ig_attempted": true
+    },
+    {
+      "sig": "reelfeat:Stop guessing where your",
+      "layout": "reel:feature",
+      "file": "creatives/gt_reel_20260820_130055.jpg",
+      "is_reel": true,
+      "at": "2026-08-20T13:02:28.660054Z",
+      "caption": "We find the one constraint capping your revenue, price the fix, and grade every call against real revenue. Diagnosis, no",
+      "permalink": "https://www.instagram.com/reel/DcQ0wHyEcMK/",
+      "campaign_key": null,
+      "archetype": null,
+      "service": null,
+      "buyer": null,
+      "hook": null,
+      "cta": null,
+      "conversion_goal": null,
+      "ig": {
+        "likes": 0,
+        "comments": 1,
+        "saved": 0,
         "shares": 0,
         "reach": 0,
-        "reach_metric": "post_impressions_unique",
+        "views": 0,
+        "permalink": "https://www.instagram.com/reel/DcQ0wHyEcMK/",
+        "insights_ok": false,
+        "insights_metrics": "",
+        "own_comments": 1,
+        "comments_external": 0,
         "engagement": 0
       },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1424,14 +1054,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1464,14 +1087,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1504,14 +1120,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1544,14 +1153,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1584,14 +1186,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1624,14 +1219,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1664,14 +1252,40 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
+      "fb": null,
+      "engagement": 0,
+      "_ig_attempted": true
+    },
+    {
+      "sig": "dem:Stop guessing which fix matter",
+      "layout": "demoted",
+      "file": "creatives/gt_auto_20260822_170110.jpg",
+      "is_reel": false,
+      "at": "2026-08-22T17:01:15.998246Z",
+      "caption": "Stop guessing which fix matters.\n\nEffort is rarely the problem. Aim is. Growth Terminal ranks the twelve places growth g",
+      "permalink": "https://www.instagram.com/p/DcWZqjmG7BC/",
+      "campaign_key": null,
+      "archetype": null,
+      "service": null,
+      "buyer": null,
+      "hook": null,
+      "cta": null,
+      "conversion_goal": null,
+      "ig": {
+        "likes": 0,
+        "comments": 1,
+        "saved": 0,
         "shares": 0,
         "reach": 0,
-        "reach_metric": "post_impressions_unique",
+        "views": 0,
+        "permalink": "https://www.instagram.com/p/DcWZqjmG7BC/",
+        "insights_ok": false,
+        "insights_metrics": "",
+        "own_comments": 1,
+        "comments_external": 0,
         "engagement": 0
       },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1704,14 +1318,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1744,14 +1351,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1784,14 +1384,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1824,14 +1417,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1864,14 +1450,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1904,14 +1483,40 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
+      "fb": null,
+      "engagement": 0,
+      "_ig_attempted": true
+    },
+    {
+      "sig": "reelfeat:Your growth has one real",
+      "layout": "reel:feature",
+      "file": "creatives/gt_reel_20260825_010054.jpg",
+      "is_reel": true,
+      "at": "2026-08-25T01:05:38.043479Z",
+      "caption": "We find the one constraint capping your revenue, price the fix, and grade every call against real revenue. Diagnosis, no",
+      "permalink": "https://www.instagram.com/reel/DccasTkjsUI/",
+      "campaign_key": null,
+      "archetype": null,
+      "service": null,
+      "buyer": null,
+      "hook": null,
+      "cta": null,
+      "conversion_goal": null,
+      "ig": {
+        "likes": 0,
+        "comments": 1,
+        "saved": 0,
         "shares": 0,
         "reach": 0,
-        "reach_metric": "post_impressions_unique",
+        "views": 0,
+        "permalink": "https://www.instagram.com/reel/DccasTkjsUI/",
+        "insights_ok": false,
+        "insights_metrics": "",
+        "own_comments": 1,
+        "comments_external": 0,
         "engagement": 0
       },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1944,14 +1549,40 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
+      "fb": null,
+      "engagement": 0,
+      "_ig_attempted": true
+    },
+    {
+      "sig": "feat:Stop guessing where your growth is stuck:gt_face_06.png",
+      "layout": "feature",
+      "file": "creatives/gt_auto_20260825_170221.jpg",
+      "is_reel": false,
+      "at": "2026-08-25T17:02:29.127735Z",
+      "caption": "Stop guessing where your growth is stuck.\n\nMost teams pour budget into the part of the funnel that already works. Growth",
+      "permalink": "https://www.instagram.com/p/DceIMJgkTux/",
+      "campaign_key": null,
+      "archetype": null,
+      "service": null,
+      "buyer": null,
+      "hook": null,
+      "cta": null,
+      "conversion_goal": null,
+      "ig": {
+        "likes": 0,
+        "comments": 1,
+        "saved": 0,
         "shares": 0,
         "reach": 0,
-        "reach_metric": "post_impressions_unique",
+        "views": 0,
+        "permalink": "https://www.instagram.com/p/DceIMJgkTux/",
+        "insights_ok": false,
+        "insights_metrics": "",
+        "own_comments": 1,
+        "comments_external": 0,
         "engagement": 0
       },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -1984,14 +1615,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2024,14 +1648,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2064,14 +1681,40 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
+      "fb": null,
+      "engagement": 0,
+      "_ig_attempted": true
+    },
+    {
+      "sig": "feat:Know what's capping revenue before you s:gt_face_01.png",
+      "layout": "feature",
+      "file": "creatives/gt_auto_20260826_210103.jpg",
+      "is_reel": false,
+      "at": "2026-08-26T21:01:12.022200Z",
+      "caption": "Know what is capping revenue before you scale it.\n\nGrowth Terminal diagnoses the constraint, forecasts the upside as a r",
+      "permalink": "https://www.instagram.com/p/DchITXmgSbX/",
+      "campaign_key": null,
+      "archetype": null,
+      "service": null,
+      "buyer": null,
+      "hook": null,
+      "cta": null,
+      "conversion_goal": null,
+      "ig": {
+        "likes": 0,
+        "comments": 1,
+        "saved": 0,
         "shares": 0,
         "reach": 0,
-        "reach_metric": "post_impressions_unique",
+        "views": 0,
+        "permalink": "https://www.instagram.com/p/DchITXmgSbX/",
+        "insights_ok": false,
+        "insights_metrics": "",
+        "own_comments": 1,
+        "comments_external": 0,
         "engagement": 0
       },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2104,14 +1747,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2144,14 +1780,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2184,14 +1813,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2224,14 +1846,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2264,14 +1879,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2304,14 +1912,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2344,14 +1945,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2384,14 +1978,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2444,14 +2031,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2504,14 +2084,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2544,14 +2117,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2584,14 +2150,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2624,14 +2183,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2664,14 +2216,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2704,14 +2249,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2744,14 +2282,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2784,14 +2315,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2824,14 +2348,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2864,14 +2381,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2904,14 +2414,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2944,14 +2447,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -2984,14 +2480,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3024,14 +2513,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3064,14 +2546,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3104,14 +2579,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3144,14 +2612,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3184,14 +2645,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3224,14 +2678,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3264,14 +2711,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3304,14 +2744,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3344,14 +2777,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3384,14 +2810,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3424,14 +2843,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3464,14 +2876,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3504,14 +2909,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3544,14 +2942,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3584,14 +2975,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3624,14 +3008,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3664,14 +3041,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3704,14 +3074,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3744,14 +3107,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3784,14 +3140,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3824,14 +3173,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3864,14 +3206,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3904,14 +3239,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3944,14 +3272,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -3984,14 +3305,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4024,14 +3338,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4064,14 +3371,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4104,14 +3404,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4144,14 +3437,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4184,14 +3470,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4224,14 +3503,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4264,14 +3536,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4304,14 +3569,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4344,14 +3602,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4384,14 +3635,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4424,14 +3668,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4464,14 +3701,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4504,14 +3734,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4544,14 +3767,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4584,14 +3800,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4624,14 +3833,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4664,14 +3866,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4704,14 +3899,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4744,14 +3932,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4784,14 +3965,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4824,14 +3998,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4864,14 +4031,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4904,14 +4064,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4944,14 +4097,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -4984,14 +4130,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5024,14 +4163,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5064,14 +4196,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5104,14 +4229,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5144,14 +4262,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5184,14 +4295,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5224,14 +4328,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5264,14 +4361,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5304,14 +4394,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5344,14 +4427,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5384,14 +4460,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5424,14 +4493,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5464,14 +4526,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5504,14 +4559,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5544,14 +4592,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5584,14 +4625,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5624,14 +4658,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5664,14 +4691,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5704,14 +4724,7 @@
         "comments_external": 0,
         "engagement": 0
       },
-      "fb": {
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "reach": 0,
-        "reach_metric": "post_impressions_unique",
-        "engagement": 0
-      },
+      "fb": null,
       "engagement": 0,
       "_ig_attempted": true
     },
@@ -5913,10 +4926,10 @@
     {
       "layout": "feature",
       "posts": 4,
-      "engagement": 14,
+      "engagement": 12,
       "ig_engagement": 12,
-      "fb_engagement": 2,
-      "avg_engagement": 3.5
+      "fb_engagement": 0,
+      "avg_engagement": 3.0
     },
     {
       "layout": "bigquote",
@@ -5940,14 +4953,6 @@
       "engagement": 8,
       "ig_engagement": 8,
       "fb_engagement": 0,
-      "avg_engagement": 1.3
-    },
-    {
-      "layout": "reel:feature",
-      "posts": 3,
-      "engagement": 4,
-      "ig_engagement": 1,
-      "fb_engagement": 3,
       "avg_engagement": 1.3
     },
     {
@@ -5975,28 +4980,12 @@
       "avg_engagement": 1.0
     },
     {
-      "layout": "demoted",
-      "posts": 1,
-      "engagement": 1,
-      "ig_engagement": 0,
-      "fb_engagement": 1,
-      "avg_engagement": 1.0
-    },
-    {
       "layout": "carousel:twelve",
       "posts": 7,
-      "engagement": 5,
+      "engagement": 4,
       "ig_engagement": 4,
-      "fb_engagement": 1,
-      "avg_engagement": 0.7
-    },
-    {
-      "layout": "beforeafter",
-      "posts": 3,
-      "engagement": 2,
-      "ig_engagement": 1,
-      "fb_engagement": 1,
-      "avg_engagement": 0.7
+      "fb_engagement": 0,
+      "avg_engagement": 0.6
     },
     {
       "layout": "reel:card",
@@ -6023,7 +5012,23 @@
       "avg_engagement": 0.4
     },
     {
+      "layout": "reel:feature",
+      "posts": 3,
+      "engagement": 1,
+      "ig_engagement": 1,
+      "fb_engagement": 0,
+      "avg_engagement": 0.3
+    },
+    {
       "layout": "carousel:plan",
+      "posts": 3,
+      "engagement": 1,
+      "ig_engagement": 1,
+      "fb_engagement": 0,
+      "avg_engagement": 0.3
+    },
+    {
+      "layout": "beforeafter",
       "posts": 3,
       "engagement": 1,
       "ig_engagement": 1,
@@ -6040,6 +5045,14 @@
     },
     {
       "layout": "carousel",
+      "posts": 1,
+      "engagement": 0,
+      "ig_engagement": 0,
+      "fb_engagement": 0,
+      "avg_engagement": 0.0
+    },
+    {
+      "layout": "demoted",
       "posts": 1,
       "engagement": 0,
       "ig_engagement": 0,
@@ -6169,13 +5182,13 @@
       }
     ],
     "ig_error_count": 150,
-    "fb_succeeded": 141,
+    "fb_succeeded": 0,
     "fb_errors": [],
     "fb_error_count": 0,
     "ig_with_insights": 0,
     "ig_reach_total": 0,
     "fb_reach_total": 0,
-    "fb_reach_metric": "post_impressions_unique",
+    "fb_reach_metric": "",
     "own_comments_excluded": 141
   }
 }
