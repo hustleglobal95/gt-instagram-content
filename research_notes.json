@@ -2,6 +2,52 @@
   "about": "Deep research knowledge base. Newest run first.",
   "runs": [
     {
+      "at": "2026-12-21T22:13:44.023Z",
+      "provider": "openai",
+      "articles": [
+        {
+          "title": "SparkToro&#8217;s New AI Skills Make Competitor Analysis, Outreach List Building, Client Pitches, and More Easy Like Sunday Morning",
+          "url": "https://sparktoro.com/blog/sparktoros-new-ai-skills-make-competitor-analysis-outreach-list-building-client-pitches-and-more-easy-like-sunday-morning/"
+        },
+        {
+          "title": "Self-driving GTM?",
+          "url": "https://www.growthunhinged.com/p/self-driving-gtm"
+        }
+      ],
+      "findings": [
+        {
+          "id": "dr_20261221_1",
+          "name": "AI Skills for Marketing",
+          "device": "list the specific marketing tasks the AI can assist with in under 10 words",
+          "evidence": "The first batch includes seven different skills we’ve tested over and over with literally dozens of businesses, small and large, B2C and B2B.",
+          "angle": "Create an ad showcasing SparkToro's AI skills for building outreach lists.",
+          "url": "https://sparktoro.com/blog/sparktoros-new-ai-skills-make-competitor-analysis-outreach-list-building-client-pitches-and-more-easy-like-sunday-morning/"
+        },
+        {
+          "id": "dr_20261221_2",
+          "name": "AI Workflow Experimentation",
+          "device": "show measurable results from a specific workflow or tool",
+          "evidence": "Experiment velocity went from 2-3 per month to 20 per week, and organic traffic is up 30% as a result.",
+          "angle": "Create a campaign showcasing the rapid experimentation of AI workflows that led to a significant increase in organic traffic.",
+          "url": "https://www.growthunhinged.com/p/self-driving-gtm"
+        }
+      ],
+      "log": [
+        "DEEP RESEARCH RUN 2026-12-21T22:13:44.023Z",
+        "feed ok: https://copyhackers.com/feed/ (14 items)",
+        "feed ok: https://adespresso.com/feed/ (10 items)",
+        "  junk title skipped: 15 Fresh Facebook Ad Examples to Inspire Your Next Campaign ",
+        "feed ok: https://sparktoro.com/blog/feed/ (10 items)",
+        "feed FAILED: https://www.marketingweek.com/feed/ (HTTP 403)",
+        "feed ok: https://www.growthunhinged.com/feed (20 items)",
+        "feed FAILED: https://ariyh.com/feed (HTTP 404)",
+        "2 fresh articles collected",
+        "distilling with openai",
+        "  STRONG finding: AI Skills for Marketing",
+        "  STRONG finding: AI Workflow Experimentation"
+      ]
+    },
+    {
       "at": "2026-12-15T11:40:52.222Z",
       "provider": "openai",
       "articles": [
