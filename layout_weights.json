@@ -104,7 +104,7 @@
     }
   },
   "reason": "Only 80 total interactions across 150 posts. Under 100 the gaps between formats are noise, not ranking. The bottleneck here is distribution, not creative format, and reweighting the rotation would optimise against randomness.",
-  "evaluatedAt": "2026-12-21T13:28:01.766Z",
+  "evaluatedAt": "2026-12-22T12:57:10.552Z",
   "gates": {
     "MIN_TOTAL_ENGAGEMENT": 100,
     "MIN_POSTS_PER_FORMAT": 8,
