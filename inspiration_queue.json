@@ -3798,5 +3798,68 @@
     "whyItWorks": "This approach emphasizes rapid experimentation and adaptation, which is crucial for staying relevant in a fast-changing market. The article states that experiment velocity increased from 2-3 per month to 20 per week, leading to a 30% increase in organic traffic. Evidence: Experiment velocity went from 2-3 per month to 20 per week, and organic traffic is up 30% as a result.",
     "gtAngle": "Create a campaign showcasing the rapid experimentation of AI workflows that led to a significant increase in organic traffic.",
     "url": "https://www.growthunhinged.com/p/self-driving-gtm"
+  },
+  {
+    "id": "rs_xrz03z",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/news/crumbls-new-cmo-on-using-the-holidays-to-jump-start-a-turnaround/886331/",
+    "capturedAt": "2026-12-28T23:57:16.117Z",
+    "structure": {
+      "wordCount": 11,
+      "lineCount": 1,
+      "avgWordsPerLine": 11,
+      "hookLength": 11,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "rs_1pk0yxa",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/",
+    "capturedAt": "2026-12-28T23:57:16.118Z",
+    "structure": {
+      "wordCount": 11,
+      "lineCount": 1,
+      "avgWordsPerLine": 11,
+      "hookLength": 11,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
+  },
+  {
+    "id": "rs_1vpultk",
+    "source": "rss",
+    "url": "https://www.marketingdive.com/news/4-shifts-social-savvy-brands-are-making-in-their-marketing/877308/",
+    "capturedAt": "2026-12-28T23:57:16.118Z",
+    "structure": {
+      "wordCount": 9,
+      "lineCount": 1,
+      "avgWordsPerLine": 9,
+      "hookLength": 9,
+      "signals": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "platforms": []
+    },
+    "nearestExistingLayout": null,
+    "novelty": "no close match in the bank",
+    "note": "headline pattern from https://www.marketingdive.com/feeds/news/",
+    "gtAngle": "",
+    "status": "new"
   }
 ]
